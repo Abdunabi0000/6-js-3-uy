@@ -1,0 +1,28 @@
+      body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(45deg, orange, yellow);
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      display: flex;
+      gap: 20px;
+    }
+    .box {
+      background: #111;
+      color: #fff;
+      padding: 20px 40px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    }
+    .box h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+    .box p {
+      margin: 5px 0 0;
+    }
+  
